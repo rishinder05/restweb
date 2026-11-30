@@ -1,0 +1,54 @@
+.header
+{
+    display: flex;
+    border: 2px solid red;
+    padding: 10px;
+    background: linear-gradient(-45deg,purple,pink,orange);
+    position: fixed;
+    width:100%;
+    top:0;
+    left:0;
+    justify-content: space-evenly;
+    border-color: pink;
+}
+footer
+{
+    position: fixed;
+    bottom: 0%;
+    background: grey;
+    left:0;
+    width: 100%;
+    text-align: center;
+}
+body
+{
+    background: linear-gradient(-45deg,purple,pink,orange);
+}
+.card
+{
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid white;
+    background: pink;
+    border-radius: 20px;
+    padding: 20px;
+    align-items: center;
+}
+.parent-card
+{
+    display: flex;
+}
+.font
+{
+    font-size: 100px;
+}
+a
+{
+    text-decoration: none;
+}
+.img
+{
+    height: 200px;
+    width: 150px;
+}
